@@ -28,6 +28,7 @@ export MCP_PYTHON="$PY"
 
 echo "Token file: $TOKEN_FILE"
 echo "Chat UI header:  Authorization: Bearer $MCP_TOKEN"
+echo "AI server:     http://ai.local:8080  (key: see ~/.llama-agent-key on ai machine)"
 echo "Stop with Ctrl+C"
 
 cd "$DIR" || exit 1
